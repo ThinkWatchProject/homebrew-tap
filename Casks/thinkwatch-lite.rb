@@ -1,6 +1,6 @@
 cask "thinkwatch-lite" do
-  version "2026.12.7"
-  sha256 "0ba68caf36ab9954674cec7852a045d3ab04516817bcb6840692a40e15d898df"
+  version "2026.12.8"
+  sha256 "32df34cda382df82ad95b77cd881a65993ccab499eaaa78237f4bcd6227b59f0"
 
   url "https://github.com/ThinkWatchProject/ThinkWatch-Lite/releases/download/v#{version}/ThinkWatch-Lite-#{version}-darwin-arm64.dmg"
   name "ThinkWatch Lite"
